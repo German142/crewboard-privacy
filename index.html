@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crewboard — Privacy Policy</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: #0a0a0f;
+            color: #e2e8f0;
+            line-height: 1.7;
+            -webkit-font-smoothing: antialiased;
+        }
+        .container {
+            max-width: 720px;
+            margin: 0 auto;
+            padding: 60px 24px 80px;
+        }
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 48px;
+        }
+        .logo-icon {
+            width: 40px;
+            height: 40px;
+            border-radius: 10px;
+            background: linear-gradient(135deg, #6366f1, #2DD4BF);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 18px;
+            font-weight: 800;
+            color: #fff;
+        }
+        .logo-text {
+            font-size: 20px;
+            font-weight: 700;
+            color: #fff;
+        }
+        h1 {
+            font-size: 32px;
+            font-weight: 800;
+            color: #fff;
+            margin-bottom: 8px;
+        }
+        .subtitle {
+            color: #94a3b8;
+            font-size: 15px;
+            margin-bottom: 40px;
+        }
+        h2 {
+            font-size: 20px;
+            font-weight: 700;
+            color: #fff;
+            margin-top: 36px;
+            margin-bottom: 12px;
+            padding-bottom: 8px;
+            border-bottom: 1px solid #1e293b;
+        }
+        h3 {
+            font-size: 16px;
+            font-weight: 600;
+            color: #cbd5e1;
+            margin-top: 20px;
+            margin-bottom: 8px;
+        }
+        p, li {
+            font-size: 15px;
+            color: #94a3b8;
+            margin-bottom: 12px;
+        }
+        ul {
+            padding-left: 20px;
+            margin-bottom: 16px;
+        }
+        li { margin-bottom: 6px; }
+        strong { color: #e2e8f0; }
+        a {
+            color: #818cf8;
+            text-decoration: none;
+        }
+        a:hover { text-decoration: underline; }
+        .badge {
+            display: inline-block;
+            background: #6366f1;
+            color: #fff;
+            font-size: 11px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            margin-bottom: 16px;
+            letter-spacing: 0.5px;
+        }
+        .card {
+            background: #111827;
+            border: 1px solid #1e293b;
+            border-radius: 12px;
+            padding: 20px;
+            margin: 16px 0;
+        }
+        .footer {
+            margin-top: 60px;
+            padding-top: 24px;
+            border-top: 1px solid #1e293b;
+            text-align: center;
+            color: #475569;
+            font-size: 13px;
+        }
+        @media (max-width: 480px) {
+            .container { padding: 32px 16px 60px; }
+            h1 { font-size: 26px; }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+
+    <div class="logo">
+        <div class="logo-icon">C</div>
+        <div class="logo-text">Crewboard</div>
+    </div>
+
+    <h1>Privacy Policy</h1>
+    <p class="subtitle">Last updated: April 1, 2026</p>
+
+    <div class="card">
+        <p><strong>Summary:</strong> Crewboard collects only the data needed to run the app (account info, messages, payments). We do not sell your data, do not track you across apps, and do not use your data for advertising.</p>
+    </div>
+
+    <h2>1. Who We Are</h2>
+    <p>Crewboard ("we", "us", "our") is a Web3 freelance marketplace app for iOS. This Privacy Policy explains how we collect, use, and protect your information when you use our app.</p>
+
+    <h2>2. Data We Collect</h2>
+
+    <h3>2.1 Account Data</h3>
+    <ul>
+        <li><strong>Email address</strong> — used for authentication via Firebase Auth</li>
+        <li><strong>Display name</strong> — shown on your profile and in messages</li>
+        <li><strong>Profile information</strong> — role, skills, bio, avatar color (provided by you)</li>
+    </ul>
+
+    <h3>2.2 Messages</h3>
+    <ul>
+        <li><strong>Chat messages</strong> — stored in Firebase Firestore to enable real-time messaging between users</li>
+        <li><strong>Attachments</strong> — image thumbnails are stored locally on your device; attachment metadata (file name, type, size) is stored in Firestore</li>
+    </ul>
+
+    <h3>2.3 Payment Data</h3>
+    <ul>
+        <li><strong>Wallet addresses</strong> — your Solana public key (not your private key or seed phrase)</li>
+        <li><strong>Transaction records</strong> — amount, status, and blockchain transaction signatures stored in Firestore</li>
+        <li><strong>Card payments</strong> — processed by Stripe. We do not store credit card numbers. Stripe handles all card data under their <a href="https://stripe.com/privacy" target="_blank">Privacy Policy</a></li>
+    </ul>
+
+    <h3>2.4 Usage Data</h3>
+    <ul>
+        <li><strong>Analytics</strong> — Firebase Analytics collects anonymized usage data (app launches, feature usage)</li>
+        <li><strong>Crash reports</strong> — Firebase Crashlytics collects crash logs to help us fix bugs</li>
+    </ul>
+
+    <h3>2.5 Data We Do NOT Collect</h3>
+    <ul>
+        <li>Location data</li>
+        <li>Contact lists</li>
+        <li>Browsing history</li>
+        <li>Private keys or seed phrases</li>
+        <li>Biometric data</li>
+    </ul>
+
+    <h2>3. How We Use Your Data</h2>
+    <ul>
+        <li><strong>Account management</strong> — to create and manage your profile</li>
+        <li><strong>Messaging</strong> — to deliver messages between users</li>
+        <li><strong>Payments</strong> — to process escrow payments via Solana or Stripe</li>
+        <li><strong>Safety</strong> — to scan messages for phishing links and scam patterns</li>
+        <li><strong>Improvements</strong> — to fix bugs and improve app performance</li>
+    </ul>
+
+    <h2>4. Data Storage and Security</h2>
+    <p>Your data is stored in <strong>Google Firebase</strong> (Firestore, Authentication) hosted in the United States. We use industry-standard security measures including:</p>
+    <ul>
+        <li>Firebase Security Rules to restrict data access</li>
+        <li>HTTPS encryption for all data in transit</li>
+        <li>Firestore encryption at rest</li>
+        <li>No storage of private keys or card numbers on our servers</li>
+    </ul>
+
+    <h2>5. Third-Party Services</h2>
+    <div class="card">
+        <ul>
+            <li><strong>Firebase</strong> (Google) — authentication, database, analytics, crash reporting</li>
+            <li><strong>Stripe</strong> — credit card payment processing</li>
+            <li><strong>Solana Blockchain</strong> — on-chain escrow payments (public, decentralized)</li>
+            <li><strong>WalletConnect</strong> — wallet connection protocol</li>
+        </ul>
+        <p>Each service operates under its own privacy policy. We encourage you to review them.</p>
+    </div>
+
+    <h2>6. Data Sharing</h2>
+    <p>We do <strong>not</strong> sell, rent, or share your personal data with third parties for marketing or advertising purposes.</p>
+    <p>Data is shared only:</p>
+    <ul>
+        <li>With other Crewboard users (your profile, messages, and job applications are visible to relevant users)</li>
+        <li>With payment processors (Stripe, Solana) to execute transactions</li>
+        <li>When required by law or to protect our rights</li>
+    </ul>
+
+    <h2>7. Your Rights</h2>
+    <p>You have the right to:</p>
+    <ul>
+        <li><strong>Access</strong> your data — view your profile and messages in the app</li>
+        <li><strong>Correct</strong> your data — edit your profile at any time</li>
+        <li><strong>Delete</strong> your account — contact us to request full account deletion</li>
+        <li><strong>Export</strong> your data — contact us for a copy of your data</li>
+    </ul>
+    <p>For EU/EEA users (GDPR): you also have the right to data portability, restriction of processing, and to lodge a complaint with your local data protection authority.</p>
+
+    <h2>8. Data Retention</h2>
+    <p>We retain your data for as long as your account is active. If you request account deletion, we will delete your personal data within <strong>30 days</strong>, except where retention is required by law (e.g., financial transaction records).</p>
+
+    <h2>9. Children's Privacy</h2>
+    <p>Crewboard is not intended for users under 17 years of age. We do not knowingly collect data from children. If you believe a child has provided us with personal data, please contact us.</p>
+
+    <h2>10. Blockchain Data</h2>
+    <p>Transactions on the Solana blockchain are <strong>public and immutable</strong>. Once a payment is recorded on-chain, it cannot be deleted or modified. Your wallet address and transaction amounts are publicly visible on blockchain explorers. This is inherent to blockchain technology and not within our control.</p>
+
+    <h2>11. Changes to This Policy</h2>
+    <p>We may update this Privacy Policy from time to time. We will notify you of significant changes through the app or by updating the "Last updated" date above.</p>
+
+    <h2>12. Contact Us</h2>
+    <p>If you have questions about this Privacy Policy or want to exercise your rights, contact us at:</p>
+    <div class="card">
+        <p><strong>Crewboard</strong><br>
+        Email: <a href="mailto:crewboard.app@gmail.com">crewboard.app@gmail.com</a></p>
+    </div>
+
+    <div class="footer">
+        <p>&copy; 2026 Crewboard. All rights reserved.</p>
+    </div>
+
+</div>
+</body>
+</html>
